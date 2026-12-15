@@ -9,6 +9,7 @@ SHA-256 `bd1b2d80e7bbbbb77d1ba3b8ff1c4acb48fd8d8782ab61aa246e4e9c2d531327`
 ## Download (any one; same file)
 1. GitHub: https://github.com/Morexxe-sudo/hqt-setup/releases/download/update-0.2.0/HQT-Update-0.2.0.exe
 2. Cloudflare: https://hqt-relay.dallati-uob.workers.dev/dl/HQT-Update-0.2.0.exe
+3. Google Drive: https://drive.google.com/uc?export=download&id=1HjUucRtr1y63FfQzPRhpwFgCKOaNPYoa (Google asks once: "Download anyway")
 
 ## بالعربي: خطوات التحديث (دقيقة واحدة)
 1. على حاسبة الكاشير الرئيسية (التي عليها البرنامج)، نزّل الملف واضغطه مرتين.
