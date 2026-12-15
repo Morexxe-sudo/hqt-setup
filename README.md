@@ -1,3 +1,47 @@
+# HQT Update 0.2.0 — كان كافيه (2026-12-15)
+
+**Update only.** Not a new install: the menu, sales, tables, staff, printers and settings stay exactly as they are.
+**تحديث فقط.** ليس تثبيتاً جديداً: المنيو والمبيعات والطاولات والموظفون والطابعات والإعدادات تبقى كما هي.
+
+**One file:** `HQT-Update-0.2.0.exe`, 17,919,896 bytes (18 MB).
+SHA-256 `bd1b2d80e7bbbbb77d1ba3b8ff1c4acb48fd8d8782ab61aa246e4e9c2d531327`
+
+## Download (any one; same file)
+1. GitHub: https://github.com/Morexxe-sudo/hqt-setup/releases/download/update-0.2.0/HQT-Update-0.2.0.exe
+2. Cloudflare: https://hqt-relay.dallati-uob.workers.dev/dl/HQT-Update-0.2.0.exe
+
+## بالعربي: خطوات التحديث (دقيقة واحدة)
+1. على حاسبة الكاشير الرئيسية (التي عليها البرنامج)، نزّل الملف واضغطه مرتين.
+   إذا قال Windows «Windows protected your PC»: اضغط More info ثم Run anyway.
+2. إذا طلب Windows كلمة سر المدير: اكتبها (نفس كلمة السر التي استُعملت عند التركيب). إذا رُكّب البرنامج بدون إذن، لا يسأل.
+3. انتظر حتى تظهر: «تم التحديث. البرنامج يعمل الآن بالنسخة 0.2.0، وكل البيانات باقية.» ثم اضغط Close.
+4. التابلتات وبقية الشاشات تتحدّث وحدها خلال ثوانٍ (تظهر لها إشارة التحديث بلون واضح).
+
+إذا لم تظهر «تم التحديث»: صوّر الشاشة وأرسلها. البيانات لا تُمس في كل الحالات.
+
+بعد التحديث (مرة واحدة، من الإدارة):
+- الإعدادات ← «اسم المحل بالإنكليزي»: Kan Caffee (يُطبع تحت «كان كافيه» في الوصل).
+- الطابعات: إذا لا تريدون نسخة الوصل على طابعة المطبخ، أطفئوا «نسخة من الوصل» لتلك الطابعة.
+- الطابعات ← «أقسام التحضير» ← «قسم جديد»: «الأراكيل» مع «طابعة القسم». ثم في المنيو، مجموعة الأراكيل ← «قسم تحضير المجموعة» ← «تعيين للكل».
+
+## English: how to update (one minute)
+1. On the main cashier PC (the one with the program), download the file and double-click it.
+   If Windows says "Windows protected your PC": More info, then Run anyway.
+2. If Windows asks for the administrator password, type it (the same one used at the install). An install made without the administrator does not ask.
+3. Wait for "Updated to 0.2.0. Your menu, sales and settings are kept.", then press Close.
+4. Tablets and other screens refresh by themselves within seconds (they show a bright update sign).
+
+## What is new in 0.2.0
+1. Receipt: minimal and formal; café name in Arabic and English on top, address, order number, items, total, a small "Powered by HQT"; no phone, no black bands, no "copy" blocks.
+2. Sales report prints on the receipt printer (Management → Reports → «طباعة»).
+3. Move a table: an order moves to another table and the table shows where it came from.
+4. «إرسال للمطبخ» sends each station its own ticket: hookahs to the hookah printer, food to the kitchen.
+5. Arabic names no longer break one letter per line (menu list on the cashier monitor and other screens).
+6. Stock in plain words: on hand, receive goods, count, waste.
+7. Shared devices open on their sections (captain, cashier, kitchen, management), then the PIN; «إعادة الاتصال» when the PC cannot be reached.
+
+---
+
 # HQT Setup — café (2026-12-14)
 
 **One file:** `HQT-Setup-Cafe.exe` — 366,059,102 bytes (349 MB), not compressed.
